@@ -1,0 +1,51 @@
+@import "styles.css";
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1.5rem;
+
+    > .section_one > div > ul {
+        list-style-type: none;
+        color: var(--colorTxtAccent);
+        padding-inline-start: 20px;
+        padding-top: 1.5rem;
+
+        > li {
+            line-height: 30px;
+        }
+    }
+    .section_two > blockquote {
+        background-color: var(--colorBgQuote);
+        border-radius: 0.5rem;
+        padding: 1rem;
+
+        > cite {
+            padding-inline-start: 20px;
+        }
+    }
+
+}
+@media (min-width: 769px) {
+        main > .section_one {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+
+            > img {
+                order: 1;
+            }
+        }
+}
+
+@media (min-width: 1024px) {
+    main > .section_one {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 1rem;
+
+        > img {
+            order: 1;
+        }
+    }
+}

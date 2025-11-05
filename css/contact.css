@@ -1,0 +1,114 @@
+@import "styles.css";
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1.5rem;
+}
+
+.section_one > img {
+    border: 1px solid var(--colorTxtMain);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}
+
+address {
+    font-style: normal;
+    font-family: var(--fontMain);
+    display: flex;
+    flex-flow: column;
+    gap: 1rem;
+
+    #contact_information {
+        display: flex;
+        flex-flow: column;
+        gap: 1rem;
+
+        a {
+            color: var(--colorTxtAccent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    }
+}
+
+.section_two {
+    display: flex;
+    flex-flow: column;
+    gap: 1.5rem;
+}
+
+fieldset {
+    border: 1px solid var(--colorTxtMain);
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    display: flex;
+    flex-flow: column;
+    gap: 1rem;
+
+    div {
+        display: flex;
+        flex-flow: column;
+        font-family: var(--fontTitle);
+    }
+
+    
+
+    textarea {
+        height: 5rem;
+    }
+
+    button {
+        align-self: start;
+        border: none;
+        border-radius: 1rem;
+        padding: 0.25rem 1.5rem;
+        color: var(--colorBgMain);
+        background-color: var(--colorTxtHeader);
+        font-size: 1.1rem;
+        font-family: var(--fontTitle);
+    }
+}
+
+    #numPersons {
+        width: 40%;
+    }
+    #numDateTime {
+        width: 70%;
+    }
+
+
+@media (min-width: 769px) {
+    #numPersons {
+        width: 10%;
+    }
+    #numDateTime {
+        width: 20%;
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+
+        > .section_one {
+            order: 1;
+        }
+    }
+    .flex {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        align-items: center;
+        gap: 10px;
+        > input {
+            width: 100%;
+        }
+    }
+    #numPersons {
+        width: 20%;
+    }
+    #numDateTime {
+        width: 90%;
+    }
+}

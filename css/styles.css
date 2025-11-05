@@ -1,0 +1,83 @@
+@import "variables.css";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+body {
+    font-family: var(--fontMain);
+
+    > header {
+        font-family: var(--fontTitle);
+        color: var(--colorTxtHeader);
+        background-color: var(--colorBgComplementary);
+        padding: 1rem;
+    }
+
+    > footer {
+        font-family: var(--fontMain);
+        text-align: center;
+        color: var(--colorTxtHeader);
+        background-color: var(--colorBgNav);
+        padding: 1rem;
+    }
+
+    nav {
+        background-color: var(--colorBgNav);
+        padding: 1rem;
+
+        > ul {
+            list-style-type: none;
+
+            > li > a {
+                text-decoration: none;
+                font-weight: bold;
+                color: var(--colorTxtHeader);
+                text-align: center;
+                font-size: 1.3rem;
+            }
+            
+            > li > a[aria-current="page"] {
+                color: var(--colorTxtAccent);
+            }
+        }
+    }
+    > main {
+        padding: 1rem 1rem 6rem 1rem;
+    }
+    @media (max-width: 768px) {
+        nav > ul {
+            gap: 0.5rem;
+        }
+        nav > ul > li > a {
+            border-bottom: 2px solid var(--colorTxtHeader);
+            display: block;
+        }
+        nav > ul > li:last-child a {
+            border-bottom: none;
+        }
+    }
+    @media (min-width: 769px) {
+          legend, label {
+            font-size: 1.3rem;
+        }
+        
+        nav > ul {
+            display: flex;
+            gap: 1rem;
+        }
+    }
+    @media (min-width: 1025px) {
+        main {
+            padding-right: 8rem;
+            padding-left: 8rem;
+        }
+    }
+}

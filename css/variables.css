@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+    --fontTitle: "Rubik", sans-serif;
+    --fontMain: "Roboto", sans-serif;
+
+    --colorBgMain: #ffffff;
+    --colorBgComplementary: #F8EDCA;
+    --colorBgNav: #E8D285;
+    --colorBgQuote: #D3D3D3;
+    --colorTxtHeader: #0038A8;
+    --colorTxtAccent: #FE4C61;
+    --colorTxtMain: black;
+
+}
